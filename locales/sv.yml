@@ -5,3 +5,5 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Döljer tystade kategorier från sidan `/categories`. Kategorierna är fortfarande tillgängliga via rullgardinsmenyn
